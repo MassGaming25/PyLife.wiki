@@ -2,4 +2,4 @@
 This is the place to obtain information for using Pylife.
 
 ## Handy Pages
-_Nothing yet, stay tuned!_
+[Install guide](https://github.com/MassGaming25/PyLife/wiki/Install-guide)
